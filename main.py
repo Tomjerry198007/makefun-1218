@@ -1,7 +1,7 @@
-# Umbrella excuse entry.
+# Cold-email subject formula entry.
 import os
 
-ENTRY_TEXT = "I didn't vanish in the rain — I stayed exactly where you abandoned me, watching you sprint home with a newspaper over your head."
+ENTRY_TEXT = "Formula: [Name], [specific result] for [Company] without [pain]? Example: Maya, 20% fewer returns for Northwind without extra staff?"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
